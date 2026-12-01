@@ -1,6 +1,6 @@
 # Portfolio d'Arnaud Royer
 
-Mon portfolio de développeur fullstack, en ligne sur [arnaudroyer.fr](https://arnaudroyer.fr). Mes projets y sont présentés comme des cartes à collectionner, avec mon parcours, mes posts et un formulaire de contact, en français et en anglais.
+Mon portfolio de développeur fullstack, en ligne sur [arnaudroyer.fr](https://arnaudroyer.fr). Mes projets y sont présentés, avec mon parcours, mes posts et un formulaire de contact, en français et en anglais.
 
 ## Stack
 
