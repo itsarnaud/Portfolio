@@ -421,12 +421,12 @@
     "data": {
       "title": "Tes données",
       "collected": "Le formulaire de contact m'envoie ton nom, ton email, le sujet choisi et ton message, plus la langue et la page d'où tu écris. Tout ça sert uniquement à te répondre.",
-      "kept": "Je supprime ton message une fois ta demande traitée. Rien n'est vendu ni partagé. Seuls mes prestataires techniques le voient passer : Vercel pour le site, OVH pour le mail.",
+      "kept": "Je supprime ton message une fois ta demande traitée. Rien n'est vendu ni partagé. Seul mon prestataire technique le voit passer : OVH, qui héberge le site et le mail.",
       "rights": "Tu peux demander à voir, corriger ou supprimer tes données en m'écrivant à <mail></mail>. Si ça coince, tu peux aussi saisir la CNIL."
     },
     "stats": {
       "title": "Statistiques et cookies",
-      "text": "Ce site ne dépose pas de cookie publicitaire. Vercel Analytics et Speed Insights mesurent la fréquentation et la vitesse du site de façon anonyme, sans cookie tiers. C'est pour ça qu'il n'y a pas de bandeau cookies :)"
+      "text": "Ce site ne dépose aucun cookie publicitaire et ne mesure pas la fréquentation. C'est pour ça qu'il n'y a pas de bandeau cookies :)"
     }
   }
 }

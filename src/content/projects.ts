@@ -732,11 +732,11 @@ const projects: Project[] = [
     },
     challenge: {
       fr: [
-        "Monter toute la chaîne seul : l'appli en Expo et React Native, une API en Hono et tRPC hébergée sur Render, une base Postgres sur Neon et la connexion avec Better Auth.",
+        "Monter toute la chaîne seul : l'appli en Expo et React Native, une API en Hono et tRPC, une base Postgres, la connexion avec Better Auth, et l'hébergement sur mon propre serveur.",
         "Puis passer par la publication sur l'App Store et Google Play, qui ont chacun leurs propres règles.",
       ],
       en: [
-        'Build the whole chain on my own: the app with Expo and React Native, an API with Hono and tRPC hosted on Render, a Postgres database on Neon and login with Better Auth.',
+        'Build the whole chain on my own: the app with Expo and React Native, an API with Hono and tRPC, a Postgres database, login with Better Auth, and hosting on my own server.',
         'Then go through publishing on the App Store and Google Play, which each have their own rules.',
       ],
     },

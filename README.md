@@ -10,7 +10,6 @@ Mon portfolio de développeur fullstack, en ligne sur [arnaudroyer.fr](https://a
 - next-intl pour le français et l'anglais
 - GSAP pour les animations au scroll et les transitions
 - Nodemailer pour le formulaire de contact
-- Vercel Analytics et Speed Insights
 
 ## Installation
 

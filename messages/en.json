@@ -421,12 +421,12 @@
     "data": {
       "title": "Your data",
       "collected": "The contact form sends me your name, your email, the topic you picked and your message, plus the language and the page you write from. All of it is only used to reply to you.",
-      "kept": "I delete your message once your request has been handled. Nothing is sold or shared. Only my technical providers handle it: Vercel for the site, OVH for the email.",
+      "kept": "I delete your message once your request has been handled. Nothing is sold or shared. Only my technical provider handles it: OVH, which hosts the site and the email.",
       "rights": "You can ask to see, correct or delete your data by writing to me at <mail></mail>. If that doesn't work out, you can also contact the CNIL, the French data protection authority."
     },
     "stats": {
       "title": "Analytics and cookies",
-      "text": "This site sets no advertising cookies. Vercel Analytics and Speed Insights measure traffic and speed anonymously, without third-party cookies. That's why there is no cookie banner :)"
+      "text": "This site sets no advertising cookies and doesn't track traffic. That's why there is no cookie banner :)"
     }
   }
 }

@@ -6,7 +6,7 @@ export const publisher = {
 };
 
 export const host = {
-  name: 'Vercel Inc.',
-  address: '440 N Barranca Ave #4133, Covina, CA 91723, USA',
-  contact: 'https://vercel.com/help',
+  name: 'OVH SAS',
+  address: '2 rue Kellermann, 59100 Roubaix, France',
+  contact: 'https://www.ovhcloud.com',
 };
