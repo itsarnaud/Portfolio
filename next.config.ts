@@ -17,6 +17,7 @@ const nextConfig: NextConfig = {
     // app/global-not-found.tsx : la 404 des adresses inconnues, dans la langue de l'adresse,
     // sans rendre tout le site dynamique (voir ce fichier).
     globalNotFound: true,
+    agentUpgrade: 'security',
   },
 };
 
