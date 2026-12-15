@@ -770,6 +770,64 @@ const projects: Project[] = [
       ],
     },
   },
+  {
+    number: 15,
+    slug: 'harmony',
+    title: 'Harmony',
+    year: 2026,
+    kind: 'fullstack',
+    category: 'school',
+    color: 'cobalt',
+    badge: { fr: 'Projet EPSI', en: 'EPSI project' },
+    url: 'https://harmony-prox.fr',
+    description: {
+      fr: 'Une interface web pour gérer plusieurs clusters Proxmox depuis un seul endroit : machines, nœuds, sauvegardes, alertes et comptes.',
+      en: 'A web interface to manage several Proxmox clusters from one place: machines, nodes, backups, alerts and accounts.',
+    },
+    pitch: { fr: 'Tous ses clusters Proxmox dans une seule interface.', en: 'All your Proxmox clusters in one interface.' },
+    tagline: {
+      fr: "Plusieurs clusters Proxmox, une seule interface, et ce qui demande de l'attention en premier.",
+      en: 'Several Proxmox clusters, one interface, and what needs attention shown first.',
+    },
+    format: { fr: 'Projet de Mastère EPSI', en: "EPSI Master's project" },
+    team: { fr: "À 5, j'ai porté le pôle dev", en: 'Team of 5, I led the dev side' },
+    about: {
+      fr: [
+        "Proxmox s'administre cluster par cluster. Harmony les réunit dans une seule interface : la vue d'ensemble montre d'abord ce qui demande de l'attention (un disque plein, une sauvegarde ratée, un cluster qui ne répond plus), puis l'état de chaque cluster.",
+        "On y gère les machines (console, snapshots, sauvegardes, clonage, pare-feu, migration), les nœuds et le réseau, avec des alertes sur les nœuds et sur les machines, des comptes avec rôles et double authentification, et un journal de chaque action. Harmony se connecte aussi, avec moins de fonctions, à VMware, KVM, XCP-ng, Hyper-V, Docker et AWS.",
+      ],
+      en: [
+        'Proxmox is managed one cluster at a time. Harmony brings them together in one interface: the overview first shows what needs attention (a full disk, a failed backup, a cluster that stopped answering), then the state of each cluster.',
+        'You manage machines (console, snapshots, backups, cloning, firewall, migration), nodes and the network, with alerts on nodes and on machines, accounts with roles and two-factor login, and a log of every action. Harmony also connects, with fewer features, to VMware, KVM, XCP-ng, Hyper-V, Docker and AWS.',
+      ],
+    },
+    challenge: {
+      fr: [
+        "Ne jamais afficher une donnée inventée. Quand un cluster ne répond pas ou qu'une action est refusée par Proxmox, Harmony le dit, avec la raison donnée par Proxmox, au lieu d'afficher une valeur vide ou fausse.",
+        "Et tenir la qualité sur une grosse base de code à 5 : chaque fonction arrive avec ses tests, plus de 1 600 au total entre le backend et l'interface, lancés à chaque push.",
+      ],
+      en: [
+        "Never show made-up data. When a cluster doesn't answer or Proxmox refuses an action, Harmony says so, with the reason Proxmox gave, instead of showing an empty or wrong value.",
+        'And keeping a large codebase solid as a team of 5: every feature ships with its tests, more than 1,600 in total across the backend and the interface, run on every push.',
+      ],
+    },
+    highlights: {
+      fr: ['Multi-clusters', 'Alertes nœuds et machines', '1 600 tests'],
+      en: ['Multi-cluster', 'Node and machine alerts', '1,600 tests'],
+    },
+    stack: ['React', 'TypeScript', 'Python', 'Flask'],
+    technologies: ['React', 'TypeScript', 'Vite', 'Tailwind', 'Zustand', 'Python', 'Flask', 'SQLite', 'Proxmox VE', 'Docker', 'nginx', 'Vitest', 'Pytest'],
+    // Captures faites avec des données d'exemple, sans vrai serveur.
+    media: {
+      poster: img('harmony', 'poster'),
+      gallery: [
+        { src: img('harmony', 'overview'), alt: { fr: "La vue d'ensemble : ce qui demande de l'attention, puis l'état des clusters", en: 'The overview: what needs attention, then the state of the clusters' } },
+        { src: img('harmony', 'machine'), alt: { fr: "La fiche d'une machine, avec ses courbes et ses sauvegardes", en: 'A machine page, with its charts and backups' } },
+        { src: img('harmony', 'alerts'), alt: { fr: 'Les alertes sur les nœuds et sur les machines', en: 'Alerts on nodes and on machines' } },
+        { src: img('harmony', 'overview-dark'), alt: { fr: "La vue d'ensemble en thème sombre", en: 'The overview in dark mode' } },
+      ],
+    },
+  },
 ];
 
 export function getProjects(): Project[] {
