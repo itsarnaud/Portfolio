@@ -1,8 +1,8 @@
 import type { Localized } from './types';
 
 export const workingOn: Localized<string[]> = {
-  fr: ['Tengo!', 'Quested', 'mon portfolio'],
-  en: ['Tengo!', 'Quested', 'my portfolio'],
+  fr: ['Tengo', 'Quested', 'mon portfolio'],
+  en: ['Tengo', 'Quested', 'my portfolio'],
 };
 
 export const marquee: { tech: string[]; offer: Localized<string[]> } = {
@@ -33,10 +33,10 @@ export const now: {
   learning: Localized;
   playing?: string;
 } = {
-  updatedAt: '2026-11',
+  updatedAt: '2026-12',
   building: {
-    fr: 'Tengo!, une appli pour jouer au Killer entre potes',
-    en: 'Tengo!, an app to play Killer with friends',
+    fr: 'Tengo, une appli pour jouer au Killer entre potes',
+    en: 'Tengo, an app to play Killer with friends',
   },
   learning: {
     fr: 'Java, Spring et Payload (le CMS)',
