@@ -49,6 +49,18 @@ export function ProjectCard({ project, headingLevel = 'h2', priority = false, cl
         <span>{project.year}</span>
       </div>
 
+      {project.media.cover ? (
+        <div className="relative aspect-16/10">
+          <Image
+            src={project.media.cover}
+            alt=""
+            fill
+            priority={priority}
+            sizes="(min-width: 1200px) 380px, (min-width: 768px) 45vw, 92vw"
+            className="object-contain"
+          />
+        </div>
+      ) : (
       <BrowserFrame className="aspect-16/10 @container" screenClassName={screenClass(project.color)}>
         {project.media.poster ? (
           <Image
@@ -63,6 +75,7 @@ export function ProjectCard({ project, headingLevel = 'h2', priority = false, cl
           <ProjectCover project={project} />
         )}
       </BrowserFrame>
+      )}
 
       <Heading id={`${id}-title`} className="text-3xl leading-[1.05] tracking-titre-carte">{project.title}</Heading>
       <p id={`${id}-desc`} className="leading-[1.45]">{project.description[locale]}</p>

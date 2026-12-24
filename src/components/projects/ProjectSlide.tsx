@@ -32,6 +32,11 @@ export function ProjectSlide({ project }: ProjectSlideProps) {
         </span>
         <span className="rounded-full border-2 border-current px-2.25 py-0.75">{t(`kinds.${project.kind}`)}</span>
       </div>
+      {project.media.cover ? (
+        <div className="relative aspect-16/10">
+          <Image src={project.media.cover} alt="" fill sizes="300px" className="object-contain" />
+        </div>
+      ) : (
       <div className={cx('relative aspect-16/10 overflow-hidden rounded-ecran border-2 border-encre @container', screenClass(project.color))}>
         {project.media.poster ? (
           <Image
@@ -45,6 +50,7 @@ export function ProjectSlide({ project }: ProjectSlideProps) {
           <ProjectCover project={project} />
         )}
       </div>
+      )}
       <h3 className="text-[34px] leading-[0.95] tracking-[-0.035em]">{project.title}</h3>
       <p className="text-[15px] leading-[1.45]">{project.description[locale]}</p>
       <span className="mt-auto inline-flex min-h-10.5 items-center gap-2 self-start rounded-bouton border-2 border-encre bg-papier px-3.5 text-[15px] font-bold text-encre">

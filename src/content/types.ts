@@ -53,6 +53,8 @@ export type Project = {
   // Sans `poster`, une couverture est générée (ProjectCover).
   media: {
     poster?: string;
+    // Captures mises en scène sur fond transparent : remplace l'affiche, sans cadre de navigateur.
+    cover?: string;
     phone?: string;
     gallery: ProjectImage[];
   };

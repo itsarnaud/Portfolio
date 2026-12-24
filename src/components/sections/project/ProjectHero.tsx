@@ -103,6 +103,11 @@ export function ProjectHero({ project }: { project: Project }) {
           )}
         </div>
 
+        {project.media.cover ? (
+          <Reveal from="parallax" className="relative mt-4 hidden aspect-16/10 md:block">
+            <Image src={project.media.cover} alt="" fill priority sizes="(min-width: 1200px) 1070px, 90vw" className="object-contain" />
+          </Reveal>
+        ) : (
         <Reveal from="parallax" className="relative mt-4 hidden md:block">
           <div className="overflow-hidden rounded-[18px] border-2 border-encre bg-papier text-encre shadow-dure-md">
             <div className="flex items-center gap-2 border-b-2 border-encre bg-blanc px-3.5 py-2.5">
@@ -116,6 +121,7 @@ export function ProjectHero({ project }: { project: Project }) {
             </div>
           </div>
         </Reveal>
+        )}
 
         {project.media.phone ? (
           <PhoneFrame className="relative mt-2 w-52.5 animate-bob self-center md:hidden">
@@ -128,6 +134,10 @@ export function ProjectHero({ project }: { project: Project }) {
               className="object-cover object-top"
             />
           </PhoneFrame>
+        ) : project.media.cover ? (
+          <div className="relative mt-2 aspect-16/10 md:hidden">
+            <Image src={project.media.cover} alt="" fill priority sizes="90vw" className="object-contain" />
+          </div>
         ) : (
           <div
             className={cx(

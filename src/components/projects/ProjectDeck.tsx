@@ -22,6 +22,7 @@ export type DeckCard = {
   color: ColorName;
   stack: string[];
   image?: string;
+  cover?: string;
 };
 
 type ProjectDeckProps = {
@@ -121,6 +122,11 @@ export function ProjectDeck({ cards, label, cursor, hint, hintTouch }: ProjectDe
                   <span>{card.numberLabel}</span>
                   <span>{card.year}</span>
                 </div>
+                {card.cover ? (
+                  <div className="relative aspect-16/11">
+                    <Image src={card.cover} alt="" fill priority sizes="(min-width: 768px) 290px, 230px" className="object-contain" />
+                  </div>
+                ) : (
                 <div
                   className={cx(
                     'relative aspect-16/11 overflow-hidden rounded-[10px] border-2 md:rounded-ecran @container',
@@ -140,6 +146,7 @@ export function ProjectDeck({ cards, label, cursor, hint, hintTouch }: ProjectDe
                     <ProjectCover project={card} />
                   )}
                 </div>
+                )}
                 <span className="font-display text-[28px] leading-none font-extrabold tracking-titre-carte md:text-[34px]">
                   {card.title}
                 </span>

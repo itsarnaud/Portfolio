@@ -29,6 +29,7 @@ export function Hero() {
     color: project.color,
     stack: project.stack,
     image: project.media.poster,
+    cover: project.media.cover,
   }));
 
   return (

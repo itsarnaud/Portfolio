@@ -55,6 +55,11 @@ export function ProjectStackCard({ project, rotate }: ProjectStackCardProps) {
         </span>
       </div>
 
+      {project.media.cover ? (
+        <div className="relative min-h-70 min-w-0 flex-[1.2_1_380px]">
+          <Image src={project.media.cover} alt="" fill sizes="(min-width: 1200px) 600px, 50vw" className="object-contain" />
+        </div>
+      ) : (
       <BrowserFrame
         className="min-h-70 min-w-0 flex-[1.2_1_380px] rounded-[18px] @container"
         screenClassName={screenClass(project.color)}
@@ -71,6 +76,7 @@ export function ProjectStackCard({ project, rotate }: ProjectStackCardProps) {
           <ProjectCover project={project} />
         )}
       </BrowserFrame>
+      )}
     </Link>
   );
 }
